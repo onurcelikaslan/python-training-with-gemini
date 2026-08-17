@@ -1,6 +1,6 @@
 # Python Learning Progress
 
-Current Status: Step 8 (In Progress)
+Current Status: Step 9 (In Progress)
 
 ## Phase 1 — Core Syntax & Types
 - [x] 1. Variables, dynamic typing, basic types, type hints basics
@@ -12,10 +12,10 @@ Current Status: Step 8 (In Progress)
 ## Phase 2 — Python-Specific Paradigms
 - [x] 6. Comprehensions (list/dict/set) as the Pythonic alternative to LINQ-style loops
 - [x] 7. Iterators and generators (`yield`)
-- [ ] 8. Modules, packages, imports, `__name__ == "__main__"` (In Progress)
+- [x] 8. Modules, packages, imports, `__name__ == "__main__"`
 
 ## Phase 3 — OOP the Python Way
-- [ ] 9. Classes, `__init__`, instance vs class attributes
+- [ ] 9. Classes, `__init__`, instance vs class attributes (In Progress)
 - [ ] 10. Dunder methods (`__repr__`, `__eq__`, `__len__`, etc.)
 - [ ] 11. Inheritance, `super()`, duck typing vs interfaces
 - [ ] 12. `typing.Protocol` / ABCs as the closest equivalent to C# interfaces
