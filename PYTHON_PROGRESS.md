@@ -1,6 +1,6 @@
 # Python Learning Progress
 
-Current Status: Step 9 (In Progress)
+Current Status: Step 12 (In Progress)
 
 ## Phase 1 — Core Syntax & Types
 - [x] 1. Variables, dynamic typing, basic types, type hints basics
@@ -15,10 +15,10 @@ Current Status: Step 9 (In Progress)
 - [x] 8. Modules, packages, imports, `__name__ == "__main__"`
 
 ## Phase 3 — OOP the Python Way
-- [ ] 9. Classes, `__init__`, instance vs class attributes (In Progress)
-- [ ] 10. Dunder methods (`__repr__`, `__eq__`, `__len__`, etc.)
-- [ ] 11. Inheritance, `super()`, duck typing vs interfaces
-- [ ] 12. `typing.Protocol` / ABCs as the closest equivalent to C# interfaces
+- [x] 9. Classes, `__init__`, instance vs class attributes
+- [x] 10. Dunder methods (`__repr__`, `__eq__`, `__len__`, etc.)
+- [x] 11. Inheritance, `super()`, duck typing vs interfaces
+- [ ] 12. `typing.Protocol` / ABCs as the closest equivalent to C# interfaces (In Progress)
 - [ ] 13. Dataclasses
 
 ## Phase 4 — Modern Typing & Data Validation
