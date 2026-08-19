@@ -1,6 +1,6 @@
 # Python Learning Progress
 
-Current Status: Step 12 (In Progress)
+Current Status: Step 15 (In Progress)
 
 ## Phase 1 — Core Syntax & Types
 - [x] 1. Variables, dynamic typing, basic types, type hints basics
@@ -18,12 +18,12 @@ Current Status: Step 12 (In Progress)
 - [x] 9. Classes, `__init__`, instance vs class attributes
 - [x] 10. Dunder methods (`__repr__`, `__eq__`, `__len__`, etc.)
 - [x] 11. Inheritance, `super()`, duck typing vs interfaces
-- [ ] 12. `typing.Protocol` / ABCs as the closest equivalent to C# interfaces (In Progress)
-- [ ] 13. Dataclasses
+- [x] 12. `typing.Protocol` / ABCs as the closest equivalent to C# interfaces
+- [x] 13. Dataclasses
 
 ## Phase 4 — Modern Typing & Data Validation
-- [ ] 14. Type hints in depth (`Optional`, `Union`, generics, `TypeVar`)
-- [ ] 15. `mypy`/`pyright` static checking
+- [x] 14. Type hints in depth (`Optional`, `Union`, generics, `TypeVar`)
+- [ ] 15. `mypy`/`pyright` static checking (In Progress)
 - [ ] 16. `Pydantic v2` basics for structured data validation
 
 ## Phase 5 — Error Handling & Context Management
