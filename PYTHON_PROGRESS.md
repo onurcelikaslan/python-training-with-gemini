@@ -23,16 +23,16 @@ Current Status: Step 15 (In Progress)
 
 ## Phase 4 — Modern Typing & Data Validation
 - [x] 14. Type hints in depth (`Optional`, `Union`, generics, `TypeVar`)
-- [ ] 15. `mypy`/`pyright` static checking (In Progress)
-- [ ] 16. `Pydantic v2` basics for structured data validation
+- [x] 15. `mypy`/`pyright` static checking
+- [x] 16. `Pydantic v2` basics for structured data validation
 
 ## Phase 5 — Error Handling & Context Management
-- [ ] 17. Exceptions: `try/except/else/finally`, custom exception classes
-- [ ] 18. Context managers (`with`, `contextlib`)
-- [ ] 19. Decorators
+- [x] 17. Exceptions: `try/except/else/finally`, custom exception classes
+- [x] 18. Context managers (`with`, `contextlib`)
+- [x] 19. Decorators
 
 ## Phase 6 — Concurrency
-- [ ] 20. `asyncio` fundamentals vs `async/await` in C# (event loop model)
+- [ ] 20. `asyncio` fundamentals vs `async/await` in C# (event loop model) (In Progress)
 - [ ] 21. Threading vs multiprocessing vs asyncio, and where the GIL matters
 
 ## Phase 7 — Tooling & Ecosystem
